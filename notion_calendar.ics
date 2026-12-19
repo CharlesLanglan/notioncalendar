@@ -7,7 +7,7 @@ BEGIN:VEVENT
 SUMMARY:Final Individual Term Project
 DTSTART;TZID="UTC-05:00":20261220T230000
 DTEND;TZID="UTC-05:00":20261220T230000
-DTSTAMP:20261219T175905Z
+DTSTAMP:20261219T190142Z
 UID:3f7f6073-19ac-815d-8470-ec2eebc4094d@notion2cal
 DESCRIPTION:Due date to be announced. Individual project and project repor
  t. Worth 20 points. Requirements and due date will be announced in class. 
