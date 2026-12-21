@@ -3,16 +3,4 @@ VERSION:2.0
 PRODID:-//notion2cal//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Notion Calendar
-BEGIN:VEVENT
-SUMMARY:Final Individual Term Project
-DTSTART;TZID="UTC-05:00":20261220T230000
-DTEND;TZID="UTC-05:00":20261220T230000
-DTSTAMP:20261220T190954Z
-UID:3f7f6073-19ac-815d-8470-ec2eebc4094d@notion2cal
-DESCRIPTION:Due date to be announced. Individual project and project repor
- t. Worth 20 points. Requirements and due date will be announced in class. 
- Syllabus schedule is tentative\; confirm deadlines in Canvas.
-URL:https://app.notion.com/p/Final-Individual-Term-Project-3f7f607319ac815
- d8470ec2eebc4094d
-END:VEVENT
 END:VCALENDAR
